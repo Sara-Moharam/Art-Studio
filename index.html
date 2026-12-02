@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ceramic Portfolio — Graduate Works</title>
+  <meta
+    name="description"
+    content="Ceramics portfolio of a recent pottery school graduate showcasing unpublished wheel-thrown and hand-built works."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Minimalist Portfolio Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Portfolio home">
+        <span class="brand-name" data-config-text="artistName">Your Name</span>
+        <span class="brand-sub">Ceramics Portfolio</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <a href="#works">Selected Works</a>
+        <a href="#about">Artist &amp; Bio</a>
+        <a href="#process">Process</a>
+        <a href="#instagram">Instagram</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero / Editorial Introduction -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Graduate Ceramics Portfolio &bull; Unpublished Archive</p>
+          <h1>Forms shaped in quiet stoneware, clay, and ash.</h1>
+          <p class="hero-lead">
+            I am a recent graduate of <span data-config-text="schoolName">[Pottery School Name]</span>.
+            This portfolio gathers my earliest studio works—pieces formed, glazed, and fired during
+            and right after school, documented here for the first time.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#works" class="btn btn-primary">View Selected Works</a>
+            <a
+              href="https://instagram.com/your_pottery_handle"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline"
+              data-config-href="instagramUrl"
+            >
+              <svg class="icon-ig" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/>
+                <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/>
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
+              </svg>
+              <span data-config-text="instagramHandle">@your_pottery_handle</span>
+            </a>
+          </div>
+
+          <dl class="hero-meta">
+            <div>
+              <dt>Background</dt>
+              <dd>Pottery School Graduate (<span data-config-text="graduationYear">2026</span>)</dd>
+            </div>
+            <div>
+              <dt>Focus</dt>
+              <dd>Wheel-Thrown &amp; Hand-Built Stoneware</dd>
+            </div>
+            <div>
+              <dt>Archive Status</dt>
+              <dd>Unpublished First Body of Work</dd>
+            </div>
+          </dl>
+        </div>
+
+        <figure class="hero-figure">
+          <!--
+            IMAGE PLACEHOLDER:
+            Replace the <div class="image-placeholder"> below with:
+            <img src="images/hero-work.jpg" alt="Featured ceramic vessel from graduate portfolio" />
+          -->
+          <div class="image-placeholder hero-placeholder">
+            <svg class="clay-svg" viewBox="0 0 240 300" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <ellipse cx="120" cy="258" rx="74" ry="9" fill="rgba(169,92,63,0.12)"/>
+              <path d="M88 58H152L144 90C172 114 184 150 180 194C176 232 154 252 120 252C86 252 64 232 60 194C56 150 68 114 96 90L88 58Z" fill="#EFEAE1" stroke="#7E6B5C" stroke-width="1.7"/>
+              <path d="M91 58C104 65 136 65 149 58" stroke="#7E6B5C" stroke-width="1.7" stroke-linecap="round"/>
+              <path d="M68 164C98 175 142 175 172 164" stroke="#A95C3F" stroke-width="1.4" stroke-dasharray="4 5"/>
+            </svg>
+            <div class="placeholder-caption">
+              <span class="placeholder-label">Featured Work Image Placeholder</span>
+              <span class="placeholder-file">Place photo at <code>images/hero-work.jpg</code> (4:5 portrait)</span>
+            </div>
+          </div>
+          <figcaption>Featured Study &mdash; Replace with a photograph of your centerpiece vessel.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Selected Works Gallery -->
+    <section class="section works-section" id="works">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Portfolio Archive</p>
+            <h2>Selected Works</h2>
+          </div>
+          <p class="section-note">
+            A curated index of finished, unpublished pieces. Click any piece to view full material
+            details, firing notes, and dimensions.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filter works by technique">
+          <button class="filter-btn is-active" type="button" data-filter="all" role="tab" aria-selected="true">All Works</button>
+          <button class="filter-btn" type="button" data-filter="wheel" role="tab" aria-selected="false">Wheel-Thrown</button>
+          <button class="filter-btn" type="button" data-filter="handbuilt" role="tab" aria-selected="false">Hand-Built</button>
+          <button class="filter-btn" type="button" data-filter="functional" role="tab" aria-selected="false">Functional Forms</button>
+          <button class="filter-btn" type="button" data-filter="glaze" role="tab" aria-selected="false">Glaze Studies</button>
+        </div>
+
+        <div class="works-grid" id="works-grid">
+          <!-- Work 01 -->
+          <article
+            class="work-card"
+            data-category="wheel"
+            data-firing="Cone 6 Reduction / Electric"
+            data-clay="Speckled Buff Stoneware, Ash Glaze"
+            data-year="2026 &bull; Unpublished"
+          >
+            <button class="work-trigger" type="button" aria-label="Open details for Tall Neck Vessel">
+              <div class="work-media">
+                <!-- Replace with: <img src="images/work-01.jpg" alt="Tall Neck Vessel in speckled stoneware" /> -->
+                <div class="image-placeholder work-placeholder">
+                  <svg viewBox="0 0 180 210" fill="none" aria-hidden="true">
+                    <ellipse cx="90" cy="180" rx="44" ry="6" fill="rgba(126,107,92,0.12)"/>
+                    <path d="M74 42H106L101 66C118 82 127 108 124 138C121 162 108 174 90 174C72 174 59 162 56 138C53 108 62 82 79 66L74 42Z" fill="#EFEAE1" stroke="#7E6B5C" stroke-width="1.6"/>
+                    <path d="M61 124C79 131 101 131 119 124" stroke="#A95C3F" stroke-width="1.3" stroke-dasharray="3 4"/>
+                  </svg>
+                  <span class="placeholder-label">Work 01</span>
+                  <span class="placeholder-file"><code>images/work-01.jpg</code></span>
+                </div>
+              </div>
+              <div class="work-info">
+                <div class="work-top">
+                  <span class="work-index">No. 01</span>
+                  <span class="work-tag">Wheel-Thrown</span>
+                </div>
+                <h3>Tall Neck Vessel</h3>
+                <p class="work-summary">Thrown in two sections with an unglazed raw grogged foot and satin wood-ash glaze.</p>
+                <div class="work-specs-line">
+                  <span>18 &times; 11 cm</span>
+                  <span>View details &rarr;</span>
+                </div>
+              </div>
+            </button>
+          </article>
+
+          <!-- Work 02 -->
+          <article
+            class="work-card"
+            data-category="functional"
+            data-firing="Cone 6 Electric"
+            data-clay="Toasted Stoneware, Celadon Slip"
+            data-year="2026 &bull; Unpublished"
+          >
+            <button class="work-trigger" type="button" aria-label="Open details for Pouring Cup &amp; Pitcher Study">
+              <div class="work-media">
+                <!-- Replace with: <img src="images/work-02.jpg" alt="Hand-thrown ceramic pitcher" /> -->
+                <div class="image-placeholder work-placeholder">
+                  <svg viewBox="0 0 180 210" fill="none" aria-hidden="true">
+                    <ellipse cx="88" cy="176" rx="42" ry="6" fill="rgba(126,107,92,0.12)"/>
+                    <path d="M62 62L108 66C104 90 120 110 118 140C116 160 104 170 86 170C68 170 56 160 54 140C52 110 64 88 62 62Z" fill="#EFEAE1" stroke="#7E6B5C" stroke-width="1.6" stroke-linejoin="round"/>
+                    <path d="M110 90C128 94 132 116 120 132" stroke="#7E6B5C" stroke-width="1.6" stroke-linecap="round"/>
+                  </svg>
+                  <span class="placeholder-label">Work 02</span>
+                  <span class="placeholder-file"><code>images/work-02.jpg</code></span>
+                </div>
+              </div>
+              <div class="work-info">
+                <div class="work-top">
+                  <span class="work-index">No. 02</span>
+                  <span class="work-tag">Functional Forms</span>
+                </div>
+                <h3>Pinched Pouring Pitcher</h3>
+                <p class="work-summary">Pulled strap handle and subtle pinched spout exploring everyday ergonomic balance.</p>
+                <div class="work-specs-line">
+                  <span>15 &times; 12 cm</span>
+                  <span>View details &rarr;</span>
+                </div>
+              </div>
+            </button>
+          </article>
+
+          <!-- Work 03 -->
+          <article
+            class="work-card"
+            data-category="handbuilt"
+            data-firing="Cone 5–6 Electric"
+            data-clay="Coarse Sculptural Clay, Raw Iron Wash"
+            data-year="2026 &bull; Unpublished"
+          >
+            <button class="work-trigger" type="button" aria-label="Open details for Hollow Arch Form">
+              <div class="work-media">
+                <!-- Replace with: <img src="images/work-03.jpg" alt="Hand-built ceramic arch sculpture" /> -->
+                <div class="image-placeholder work-placeholder">
+                  <svg viewBox="0 0 180 210" fill="none" aria-hidden="true">
+                    <ellipse cx="90" cy="176" rx="46" ry="6" fill="rgba(126,107,92,0.12)"/>
+                    <path d="M58 170C50 132 56 76 90 52C124 76 130 132 122 170H58Z" fill="#EFEAE1" stroke="#7E6B5C" stroke-width="1.6" stroke-linejoin="round"/>
+                    <circle cx="90" cy="112" r="15" fill="#F8F5F0" stroke="#7E6B5C" stroke-width="1.6"/>
+                  </svg>
+                  <span class="placeholder-label">Work 03</span>
+                  <span class="placeholder-file"><code>images/work-03.jpg</code></span>
+                </div>
+              </div>
+              <div class="work-info">
+                <div class="work-top">
+                  <span class="work-index">No. 03</span>
+                  <span class="work-tag">Hand-Built</span>
+                </div>
+                <h3>Hollow Arch Form</h3>
+                <p class="work-summary">Coil-built sculptural vessel examining negative space, textured ridges, and shadow.</p>
+                <div class="work-specs-line">
+                  <span>24 &times; 16 cm</span>
+                  <span>View details &rarr;</span>
+                </div>
+              </div>
+            </button>
+          </article>
+
+          <!-- Work 04 -->
+          <article
+            class="work-card"
+            data-category="glaze"
+            data-firing="Cone 6 Oxidation"
+            data-clay="Porcelain-Stoneware Blend, Copper-Iron Test"
+            data-year="2026 &bull; Unpublished"
+          >
+            <button class="work-trigger" type="button" aria-label="Open details for Mineral Chawan Study">
+              <div class="work-media">
+                <!-- Replace with: <img src="images/work-04.jpg" alt="Glaze study tea bowl" /> -->
+                <div class="image-placeholder work-placeholder">
+                  <svg viewBox="0 0 180 210" fill="none" aria-hidden="true">
+                    <ellipse cx="90" cy="172" rx="40" ry="6" fill="rgba(126,107,92,0.12)"/>
+                    <path d="M48 88C48 136 62 158 90 158C118 158 132 136 132 88" fill="#EFEAE1" stroke="#7E6B5C" stroke-width="1.6"/>
+                    <ellipse cx="90" cy="88" rx="42" ry="10" fill="#F8F5F0" stroke="#7E6B5C" stroke-width="1.6"/>
+                    <path d="M68 158L72 166H108L112 158" stroke="#7E6B5C" stroke-width="1.6" stroke-linejoin="round"/>
+                  </svg>
+                  <span class="placeholder-label">Work 04</span>
+                  <span class="placeholder-file"><code>images/work-04.jpg</code></span>
+                </div>
+              </div>
+              <div class="work-info">
+                <div class="work-top">
+                  <span class="work-index">No. 04</span>
+                  <span class="work-tag">Glaze Studies</span>
+                </div>
+                <h3>Mineral Chawan Study</h3>
+                <p class="work-summary">Carved foot ring and layered mineral glaze test capturing subtle crawling and pooling.</p>
+                <div class="work-specs-line">
+                  <span>9 &times; 12 cm</span>
+                  <span>View details &rarr;</span>
+                </div>
+              </div>
+            </button>
+          </article>
+
+          <!-- Work 05 -->
+          <article
+            class="work-card"
+            data-category="functional"
+            data-firing="Cone 6 Electric"
+            data-clay="Warm Buff Clay, Oatmeal Matte Glaze"
+            data-year="2026 &bull; Unpublished"
+          >
+            <button class="work-trigger" type="button" aria-label="Open details for Deep Nesting Bowl">
+              <div class="work-media">
+                <!-- Replace with: <img src="images/work-05.jpg" alt="Wide ceramic bowl" /> -->
+                <div class="image-placeholder work-placeholder">
+                  <svg viewBox="0 0 180 210" fill="none" aria-hidden="true">
+                    <ellipse cx="90" cy="170" rx="50" ry="6" fill="rgba(126,107,92,0.12)"/>
+                    <path d="M36 100C36 142 60 162 90 162C120 162 144 142 144 100H36Z" fill="#EFEAE1" stroke="#7E6B5C" stroke-width="1.6" stroke-linejoin="round"/>
+                    <ellipse cx="90" cy="100" rx="54" ry="11" fill="#F8F5F0" stroke="#7E6B5C" stroke-width="1.6"/>
+                  </svg>
+                  <span class="placeholder-label">Work 05</span>
+                  <span class="placeholder-file"><code>images/work-05.jpg</code></span>
+                </div>
+              </div>
+              <div class="work-info">
+                <div class="work-top">
+                  <span class="work-index">No. 05</span>
+                  <span class="work-tag">Functional Forms</span>
+                </div>
+                <h3>Wide Nesting Bowl</h3>
+                <p class="work-summary">Thinly trimmed rim and wide interior basin finished in a soft satin oatmeal glaze.</p>
+                <div class="work-specs-line">
+                  <span>8 &times; 22 cm</span>
+                  <span>View details &rarr;</span>
+                </div>
+              </div>
+            </button>
+          </article>
+
+          <!-- Work 06 -->
+          <article
+            class="work-card"
+            data-category="wheel"
+            data-firing="Cone 6 Electric"
+            data-clay="Iron-Rich Clay, Clear Satin Interior"
+            data-year="2026 &bull; Unpublished"
+          >
+            <button class="work-trigger" type="button" aria-label="Open details for Fluted Cylinder Pair">
+              <div class="work-media">
+                <!-- Replace with: <img src="images/work-06.jpg" alt="Fluted stoneware cylinders" /> -->
+                <div class="image-placeholder work-placeholder">
+                  <svg viewBox="0 0 180 210" fill="none" aria-hidden="true">
+                    <ellipse cx="70" cy="172" rx="28" ry="5" fill="rgba(126,107,92,0.12)"/>
+                    <ellipse cx="116" cy="172" rx="24" ry="5" fill="rgba(126,107,92,0.12)"/>
+                    <rect x="46" y="72" width="48" height="96" rx="4" fill="#EFEAE1" stroke="#7E6B5C" stroke-width="1.6"/>
+                    <rect x="96" y="96" width="40" height="72" rx="4" fill="#E6DFD3" stroke="#7E6B5C" stroke-width="1.6"/>
+                    <line x1="60" y1="78" x2="60" y2="162" stroke="#A95C3F" stroke-width="1.2" opacity="0.55"/>
+                    <line x1="70" y1="78" x2="70" y2="162" stroke="#A95C3F" stroke-width="1.2" opacity="0.55"/>
+                    <line x1="80" y1="78" x2="80" y2="162" stroke="#A95C3F" stroke-width="1.2" opacity="0.55"/>
+                  </svg>
+                  <span class="placeholder-label">Work 06</span>
+                  <span class="placeholder-file"><code>images/work-06.jpg</code></span>
+                </div>
+              </div>
+              <div class="work-info">
+                <div class="work-top">
+                  <span class="work-index">No. 06</span>
+                  <span class="work-tag">Wheel-Thrown</span>
+                </div>
+                <h3>Fluted Cylinder Pair</h3>
+                <p class="work-summary">Wheel-thrown cylinders carved at leather-hard stage to highlight vertical rhythm.</p>
+                <div class="work-specs-line">
+                  <span>16 cm &amp; 12 cm</span>
+                  <span>View details &rarr;</span>
+                </div>
+              </div>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Artist Bio & Graduation Background -->
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <figure class="about-figure">
+          <!-- Replace with: <img src="images/artist-studio.jpg" alt="Portrait of the ceramicist at the pottery wheel" /> -->
+          <div class="image-placeholder portrait-placeholder">
+            <svg viewBox="0 0 220 260" fill="none" aria-hidden="true">
+              <circle cx="110" cy="86" r="32" fill="#EFEAE1" stroke="#7E6B5C" stroke-width="1.6"/>
+              <path d="M54 212C58 168 80 144 110 144C140 144 162 168 166 212" fill="#EFEAE1" stroke="#7E6B5C" stroke-width="1.6"/>
+              <ellipse cx="110" cy="220" rx="62" ry="9" stroke="#A95C3F" stroke-width="1.4" stroke-dasharray="4 4"/>
+            </svg>
+            <div class="placeholder-caption">
+              <span class="placeholder-label">Artist / Studio Portrait Placeholder</span>
+              <span class="placeholder-file"><code>images/artist-studio.jpg</code></span>
+            </div>
+          </div>
+        </figure>
+
+        <div class="about-copy">
+          <p class="eyebrow">Artist Statement &amp; Bio</p>
+          <h2>Bridging quiet utility and tactile form after pottery school.</h2>
+          <p>
+            Having recently graduated from <span data-config-text="schoolName">[Pottery School Name]</span>,
+            my practice centers on slowing down with raw stoneware and porcelain. Rather than rushing
+            into retail, I created this portfolio as an honest visual record of my earliest finished pieces.
+          </p>
+          <p>
+            My work explores how subtle throwing lines, unglazed clay edges, and mineral glazes
+            respond to light and touch. Each piece in this archive reflects ongoing experiments between
+            functional vessel-making and sculptural proportion.
+          </p>
+
+          <div class="cv-block">
+            <h3>Education &amp; Milestones</h3>
+            <ul class="cv-list">
+              <li>
+                <span class="cv-year" data-config-text="graduationYear">2026</span>
+                <div>
+                  <strong>Ceramics Program Graduate</strong>
+                  <span data-config-text="schoolName">[Pottery School Name] &mdash; City, Country</span>
+                </div>
+              </li>
+              <li>
+                <span class="cv-year" data-config-text="graduationYear">2026</span>
+                <div>
+                  <strong>First Independent Studio Batch</strong>
+                  <span>Unpublished wheel-thrown &amp; hand-built stoneware archive</span>
+                </div>
+              </li>
+              <li>
+                <span class="cv-year">Ongoing</span>
+                <div>
+                  <strong>Glaze Chemistry &amp; Form Studies</strong>
+                  <span>Documenting tests and new kiln openings on Instagram</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Studio Process Gallery -->
+    <section class="section process-section" id="process">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">In the Studio</p>
+            <h2>Material &amp; Process</h2>
+          </div>
+          <p class="section-note">
+            Three image slots to show your hands on the wheel, greenware trimming, or glaze test tiles.
+          </p>
+        </div>
+
+        <div class="process-grid">
+          <figure class="process-card">
+            <div class="image-placeholder process-placeholder">
+              <span class="placeholder-label">Process Photo 01</span>
+              <span class="placeholder-file"><code>images/process-01.jpg</code></span>
+            </div>
+            <figcaption>
+              <strong>01. Wedging &amp; Throwing</strong>
+              <span>Centering stoneware clay and pulling walls on the wheel.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="process-card">
+            <div class="image-placeholder process-placeholder">
+              <span class="placeholder-label">Process Photo 02</span>
+              <span class="placeholder-file"><code>images/process-02.jpg</code></span>
+            </div>
+            <figcaption>
+              <strong>02. Trimming &amp; Carving</strong>
+              <span>Refining foot rings and surface textures at leather-hard stage.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="process-card">
+            <div class="image-placeholder process-placeholder">
+              <span class="placeholder-label">Process Photo 03</span>
+              <span class="placeholder-file"><code>images/process-03.jpg</code></span>
+            </div>
+            <figcaption>
+              <strong>03. Glaze Tests &amp; Kiln</strong>
+              <span>Testing mineral glazes before final high-temperature firing.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Instagram Account Placeholder -->
+    <section class="section instagram-section" id="instagram">
+      <div class="container">
+        <div class="instagram-panel">
+          <div class="instagram-top">
+            <div>
+              <p class="eyebrow">Social Archive &amp; Studio Journal</p>
+              <h2>Follow Along on Instagram</h2>
+              <p class="instagram-desc">
+                New unpublished pieces, kiln unloadings, and work-in-progress studies will be shared
+                on Instagram as the studio grows.
+              </p>
+            </div>
+
+            <div class="instagram-badge">
+              <span class="badge-caption">Instagram Account Placeholder</span>
+              <a
+                href="https://instagram.com/your_pottery_handle"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="ig-handle-link"
+                data-config-href="instagramUrl"
+              >
+                <svg class="icon-ig" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/>
+                  <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/>
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
+                </svg>
+                <span data-config-text="instagramHandle">@your_pottery_handle</span>
+              </a>
+              <small>Edit <code>instagramHandle</code> &amp; <code>instagramUrl</code> in <code>script.js</code></small>
+            </div>
+          </div>
+
+          <div class="ig-grid" aria-label="Instagram photo placeholders">
+            <div class="image-placeholder ig-tile">
+              <span class="placeholder-label">IG 01</span>
+              <span class="placeholder-file"><code>images/ig-01.jpg</code></span>
+            </div>
+            <div class="image-placeholder ig-tile">
+              <span class="placeholder-label">IG 02</span>
+              <span class="placeholder-file"><code>images/ig-02.jpg</code></span>
+            </div>
+            <div class="image-placeholder ig-tile">
+              <span class="placeholder-label">IG 03</span>
+              <span class="placeholder-file"><code>images/ig-03.jpg</code></span>
+            </div>
+            <div class="image-placeholder ig-tile">
+              <span class="placeholder-label">IG 04</span>
+              <span class="placeholder-file"><code>images/ig-04.jpg</code></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy">
+          <p class="eyebrow">Get in Touch</p>
+          <h2>Exhibitions, collaborations &amp; studio notes.</h2>
+          <p>
+            Whether you are a curator, fellow ceramicist, or simply connecting over clay, feel free
+            to reach out by email or via Instagram.
+          </p>
+
+          <dl class="contact-list">
+            <div>
+              <dt>Email Placeholder</dt>
+              <dd><a href="mailto:hello@yourpotterystudio.com" data-config-mailto="email" data-config-text="email">hello@yourpotterystudio.com</a></dd>
+            </div>
+            <div>
+              <dt>Instagram Placeholder</dt>
+              <dd><a href="https://instagram.com/your_pottery_handle" target="_blank" rel="noopener noreferrer" data-config-href="instagramUrl" data-config-text="instagramHandle">@your_pottery_handle</a></dd>
+            </div>
+            <div>
+              <dt>Location Placeholder</dt>
+              <dd data-config-text="city">City, Country</dd>
+            </div>
+          </dl>
+        </div>
+
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-field">
+            <label for="sender-name">Name</label>
+            <input id="sender-name" name="name" type="text" placeholder="Your name" required />
+          </div>
+          <div class="form-field">
+            <label for="sender-email">Email</label>
+            <input id="sender-email" name="email" type="email" placeholder="you@example.com" required />
+          </div>
+          <div class="form-field">
+            <label for="sender-subject">Subject</label>
+            <input id="sender-subject" name="subject" type="text" placeholder="Exhibition, collaboration, or studio note" />
+          </div>
+          <div class="form-field">
+            <label for="sender-message">Message</label>
+            <textarea id="sender-message" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary full-width">Send Message</button>
+          <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <strong data-config-text="artistName">Your Name</strong>
+        <span>&mdash; Ceramics Portfolio</span>
+      </div>
+      <div class="footer-links">
+        <a href="#works">Works</a>
+        <a href="#about">Bio</a>
+        <a href="#process">Process</a>
+        <a href="https://instagram.com/your_pottery_handle" target="_blank" rel="noopener noreferrer" data-config-href="instagramUrl" data-config-text="instagramHandle">@your_pottery_handle</a>
+      </div>
+      <p class="footer-copy">&copy; <span id="year"></span> <span data-config-text="artistName">Your Name</span></p>
+    </div>
+  </footer>
+
+  <!-- Exhibition Work Lightbox Modal -->
+  <div class="modal-backdrop" id="work-modal" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" type="button" id="modal-close" aria-label="Close work details">&times;</button>
+      <div class="modal-grid">
+        <div class="modal-visual" id="modal-visual"></div>
+        <div class="modal-body">
+          <p class="eyebrow" id="modal-category">Category</p>
+          <h2 id="modal-title">Work Title</h2>
+          <p class="modal-year" id="modal-year"></p>
+          <p class="modal-desc" id="modal-desc"></p>
+
+          <dl class="modal-specs">
+            <div>
+              <dt>Dimensions</dt>
+              <dd id="modal-size">—</dd>
+            </div>
+            <div>
+              <dt>Clay &amp; Glaze</dt>
+              <dd id="modal-clay">—</dd>
+            </div>
+            <div>
+              <dt>Firing</dt>
+              <dd id="modal-firing">—</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
